@@ -1,0 +1,1137 @@
+{
+  "metadata": {
+    "generated": "2026-04-02T03:28:59.982Z",
+    "totalRuns": 2376,
+    "windowSize": 20
+  },
+  "enrichedTerms": [
+    {
+      "term": "אמת",
+      "label": "Emet (Truth)",
+      "cat": "concept",
+      "enrichment": 2.3168402991806905,
+      "fibCount": 51,
+      "globalCount": 178
+    },
+    {
+      "term": "גבריאל",
+      "label": "Gabriel (archangel)",
+      "cat": "angels",
+      "enrichment": 1.744088160628909,
+      "fibCount": 11,
+      "globalCount": 51
+    },
+    {
+      "term": "חכמה",
+      "label": "Chokhmah (Wisdom)",
+      "cat": "sefirot",
+      "enrichment": 1.4659241796673603,
+      "fibCount": 62,
+      "globalCount": 342
+    },
+    {
+      "term": "מלאכא",
+      "label": "Malakha (angel)",
+      "cat": "angels",
+      "enrichment": 1.443969094027181,
+      "fibCount": 15,
+      "globalCount": 84
+    },
+    {
+      "term": "רפאל",
+      "label": "Raphael (archangel)",
+      "cat": "angels",
+      "enrichment": 1.4269812223327434,
+      "fibCount": 3,
+      "globalCount": 17
+    },
+    {
+      "term": "זווגא",
+      "label": "Zivuga (Divine coupling)",
+      "cat": "action",
+      "enrichment": 1.4171737912514188,
+      "fibCount": 34,
+      "globalCount": 194
+    },
+    {
+      "term": "שכינה",
+      "label": "Shekhinah (Hebrew form)",
+      "cat": "divine",
+      "enrichment": 1.406300335052559,
+      "fibCount": 4,
+      "globalCount": 23
+    },
+    {
+      "term": "חסד",
+      "label": "Chesed (Mercy)",
+      "cat": "sefirot",
+      "enrichment": 1.212934038982832,
+      "fibCount": 72,
+      "globalCount": 480
+    },
+    {
+      "term": "שכינתא",
+      "label": "Shekhinah (Presence)",
+      "cat": "divine",
+      "enrichment": 1.2026673663433158,
+      "fibCount": 123,
+      "globalCount": 827
+    },
+    {
+      "term": "שרשא",
+      "label": "Sharsha (Root)",
+      "cat": "tree",
+      "enrichment": 1.1026673081662108,
+      "fibCount": 6,
+      "globalCount": 44
+    },
+    {
+      "term": "נהורא",
+      "label": "Nehora (Radiance)",
+      "cat": "concept",
+      "enrichment": 1.0765324803881917,
+      "fibCount": 88,
+      "globalCount": 661
+    },
+    {
+      "term": "עלאה",
+      "label": "Ila'ah (Upper/Above)",
+      "cat": "structure",
+      "enrichment": 1.0609801082281258,
+      "fibCount": 354,
+      "globalCount": 2698
+    },
+    {
+      "term": "קדישא",
+      "label": "Ha-Kadosh (Holy One)",
+      "cat": "divine",
+      "enrichment": 1.0536491578979275,
+      "fibCount": 298,
+      "globalCount": 2287
+    },
+    {
+      "term": "אתדבק",
+      "label": "Hitdabek (Cleaving/Dvekut)",
+      "cat": "action",
+      "enrichment": 1.0528941310614863,
+      "fibCount": 75,
+      "globalCount": 576
+    },
+    {
+      "term": "נחית",
+      "label": "Nachit (Descends)",
+      "cat": "action",
+      "enrichment": 1.0233190403329102,
+      "fibCount": 51,
+      "globalCount": 403
+    },
+    {
+      "term": "סליק",
+      "label": "Salik (Ascends)",
+      "cat": "action",
+      "enrichment": 1.0127720115109775,
+      "fibCount": 127,
+      "globalCount": 1014
+    },
+    {
+      "term": "אמצע",
+      "label": "Emtza (Middle/Center)",
+      "cat": "structure",
+      "enrichment": 1.0072808628231131,
+      "fibCount": 36,
+      "globalCount": 289
+    },
+    {
+      "term": "תתאה",
+      "label": "Tata'ah (Lower/Below)",
+      "cat": "structure",
+      "enrichment": 1.0026921388924745,
+      "fibCount": 62,
+      "globalCount": 500
+    },
+    {
+      "term": "רזא",
+      "label": "Raza (Mystery/Secret)",
+      "cat": "concept",
+      "enrichment": 1.0015458268546584,
+      "fibCount": 339,
+      "globalCount": 2737
+    },
+    {
+      "term": "חשוכא",
+      "label": "Chashokha (Darkness)",
+      "cat": "concept",
+      "enrichment": 0.9901502359043527,
+      "fibCount": 18,
+      "globalCount": 147
+    },
+    {
+      "term": "סוד",
+      "label": "Sod (Secret)",
+      "cat": "concept",
+      "enrichment": 0.9889630054056665,
+      "fibCount": 34,
+      "globalCount": 278
+    },
+    {
+      "term": "דעת",
+      "label": "Da'at (Knowledge)",
+      "cat": "concept",
+      "enrichment": 0.9719671764803997,
+      "fibCount": 72,
+      "globalCount": 599
+    },
+    {
+      "term": "אהבה",
+      "label": "Ahavah (Love)",
+      "cat": "concept",
+      "enrichment": 0.9703472311862656,
+      "fibCount": 15,
+      "globalCount": 125
+    },
+    {
+      "term": "נצח",
+      "label": "Netzach (Victory)",
+      "cat": "sefirot",
+      "enrichment": 0.9703472311862655,
+      "fibCount": 21,
+      "globalCount": 175
+    },
+    {
+      "term": "שמאלא",
+      "label": "Smala (Left side)",
+      "cat": "structure",
+      "enrichment": 0.9560511393824164,
+      "fibCount": 107,
+      "globalCount": 905
+    },
+    {
+      "term": "אור",
+      "label": "Ohr (Light)",
+      "cat": "concept",
+      "enrichment": 0.9416753257456517,
+      "fibCount": 402,
+      "globalCount": 3452
+    },
+    {
+      "term": "הוד",
+      "label": "Hod (Splendor)",
+      "cat": "sefirot",
+      "enrichment": 0.9414949660962202,
+      "fibCount": 124,
+      "globalCount": 1065
+    },
+    {
+      "term": "יסוד",
+      "label": "Yesod (Foundation)",
+      "cat": "sefirot",
+      "enrichment": 0.9385799111176675,
+      "fibCount": 26,
+      "globalCount": 224
+    },
+    {
+      "term": "כתר",
+      "label": "Keter (Crown)",
+      "cat": "sefirot",
+      "enrichment": 0.8954546596517552,
+      "fibCount": 33,
+      "globalCount": 298
+    },
+    {
+      "term": "תפארת",
+      "label": "Tiferet (Beauty)",
+      "cat": "sefirot",
+      "enrichment": 0.8885963655551883,
+      "fibCount": 10,
+      "globalCount": 91
+    },
+    {
+      "term": "שדי",
+      "label": "Shaddai (Almighty)",
+      "cat": "divine",
+      "enrichment": 0.8870966248538293,
+      "fibCount": 26,
+      "globalCount": 237
+    },
+    {
+      "term": "אילנא",
+      "label": "Ilana (Tree of Life)",
+      "cat": "tree",
+      "enrichment": 0.8806781801195479,
+      "fibCount": 55,
+      "globalCount": 505
+    },
+    {
+      "term": "יחודא",
+      "label": "Yichuda (Unification)",
+      "cat": "action",
+      "enrichment": 0.8612549389227211,
+      "fibCount": 36,
+      "globalCount": 338
+    },
+    {
+      "term": "ימינא",
+      "label": "Yamina (Right side)",
+      "cat": "structure",
+      "enrichment": 0.8486050457733907,
+      "fibCount": 104,
+      "globalCount": 991
+    },
+    {
+      "term": "שלם",
+      "label": "Shalem (Wholeness)",
+      "cat": "concept",
+      "enrichment": 0.8143038825333612,
+      "fibCount": 43,
+      "globalCount": 427
+    },
+    {
+      "term": "מלכות",
+      "label": "Malkhut (Kingdom)",
+      "cat": "sefirot",
+      "enrichment": 0.8086226926552214,
+      "fibCount": 29,
+      "globalCount": 290
+    },
+    {
+      "term": "אחד",
+      "label": "Echad (One/Unity)",
+      "cat": "concept",
+      "enrichment": 0.8030841810616925,
+      "fibCount": 87,
+      "globalCount": 876
+    },
+    {
+      "term": "בינה",
+      "label": "Binah (Understanding)",
+      "cat": "sefirot",
+      "enrichment": 0.7927673457404131,
+      "fibCount": 10,
+      "globalCount": 102
+    },
+    {
+      "term": "גבורה",
+      "label": "Gevurah (Strength)",
+      "cat": "sefirot",
+      "enrichment": 0.7910439384670644,
+      "fibCount": 18,
+      "globalCount": 184
+    },
+    {
+      "term": "מיכאל",
+      "label": "Michael (archangel)",
+      "cat": "angels",
+      "enrichment": 0.7487247154215012,
+      "fibCount": 5,
+      "globalCount": 54
+    },
+    {
+      "term": "אלהים",
+      "label": "Elohim",
+      "cat": "divine",
+      "enrichment": 0.68952322629515,
+      "fibCount": 11,
+      "globalCount": 129
+    },
+    {
+      "term": "ענפין",
+      "label": "Anfin (Branches)",
+      "cat": "tree",
+      "enrichment": 0.6628054857829683,
+      "fibCount": 5,
+      "globalCount": 61
+    },
+    {
+      "term": "אדני",
+      "label": "Adonai",
+      "cat": "divine",
+      "enrichment": 0.41467830392575455,
+      "fibCount": 4,
+      "globalCount": 78
+    },
+    {
+      "term": "יהוה",
+      "label": "YHVH (Tetragrammaton)",
+      "cat": "divine",
+      "enrichment": 0,
+      "fibCount": 0,
+      "globalCount": 1
+    }
+  ],
+  "sectionDensity": [
+    {
+      "section": "הקדמה",
+      "runs": 6,
+      "density": 82.1917808219178
+    },
+    {
+      "section": "צו",
+      "runs": 45,
+      "density": 43.765804318226024
+    },
+    {
+      "section": "מקץ",
+      "runs": 18,
+      "density": 39.104931566369764
+    },
+    {
+      "section": "ויגש",
+      "runs": 25,
+      "density": 38.255547054322875
+    },
+    {
+      "section": "בא",
+      "runs": 46,
+      "density": 37.39837398373984
+    },
+    {
+      "section": "וירא",
+      "runs": 87,
+      "density": 36.48257642470751
+    },
+    {
+      "section": "ויקהל",
+      "runs": 91,
+      "density": 36.417480390587485
+    },
+    {
+      "section": "אחרי מות",
+      "runs": 118,
+      "density": 36.026134212615254
+    },
+    {
+      "section": "שמיני",
+      "runs": 24,
+      "density": 35.61887800534283
+    },
+    {
+      "section": "תולדות",
+      "runs": 45,
+      "density": 35.2112676056338
+    },
+    {
+      "section": "ויקרא",
+      "runs": 89,
+      "density": 35.0435090758751
+    },
+    {
+      "section": "שמות",
+      "runs": 73,
+      "density": 34.92488757056741
+    },
+    {
+      "section": "יתרו",
+      "runs": 90,
+      "density": 33.4286669390484
+    },
+    {
+      "section": "ויחי",
+      "runs": 129,
+      "density": 32.18562874251497
+    },
+    {
+      "section": "וארא",
+      "runs": 430,
+      "density": 32.16805188781579
+    },
+    {
+      "section": "נח",
+      "runs": 57,
+      "density": 32.147087022728556
+    },
+    {
+      "section": "לך לך",
+      "runs": 98,
+      "density": 32.01568114995099
+    },
+    {
+      "section": "שופטים",
+      "runs": 27,
+      "density": 31.601123595505616
+    },
+    {
+      "section": "עקב",
+      "runs": 48,
+      "density": 31.368448568814536
+    },
+    {
+      "section": "פקודי",
+      "runs": 172,
+      "density": 31.210872997151103
+    },
+    {
+      "section": "בראשית",
+      "runs": 97,
+      "density": 31.067836781756455
+    },
+    {
+      "section": "משפטים",
+      "runs": 75,
+      "density": 30.594762176715346
+    },
+    {
+      "section": "תזריע",
+      "runs": 32,
+      "density": 28.84702064364915
+    },
+    {
+      "section": "חיי שרה",
+      "runs": 37,
+      "density": 28.764673870792194
+    },
+    {
+      "section": "הקדמת הזהר",
+      "runs": 161,
+      "density": 27.912137445606007
+    },
+    {
+      "section": "בשלח",
+      "runs": 63,
+      "density": 26.362038664323375
+    },
+    {
+      "section": "וישב",
+      "runs": 37,
+      "density": 26.30269424895145
+    },
+    {
+      "section": "תרומה",
+      "runs": 56,
+      "density": 25.54161915621437
+    },
+    {
+      "section": "ויצא",
+      "runs": 46,
+      "density": 23.897345316639825
+    },
+    {
+      "section": "תצוה",
+      "runs": 19,
+      "density": 23.625963690624225
+    },
+    {
+      "section": "מצורע",
+      "runs": 8,
+      "density": 21.875854525567405
+    },
+    {
+      "section": "וישלח",
+      "runs": 27,
+      "density": 19.723865877712033
+    }
+  ],
+  "topRuns": [
+    {
+      "ref": "זוהר חלק ג דף כט/א",
+      "section": "צו",
+      "length": 4,
+      "maxError": 0.10077519379844961,
+      "values": [
+        58,
+        71,
+        142,
+        210
+      ],
+      "words": [
+        "ואימא",
+        "מלא",
+        "לאוקדא",
+        "עצים"
+      ],
+      "termHits": 8,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ב דף סז/ב",
+      "section": "יתרו",
+      "length": 4,
+      "maxError": 0.04285714285714286,
+      "values": [
+        35,
+        18,
+        52,
+        67
+      ],
+      "words": [
+        "לה",
+        "יח",
+        "בן",
+        "אוני"
+      ],
+      "termHits": 3,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק א דף רלג/א",
+      "section": "ויחי",
+      "length": 4,
+      "maxError": 0.08614864864864864,
+      "values": [
+        541,
+        51,
+        541,
+        541
+      ],
+      "words": [
+        "ישראל",
+        "מאי",
+        "ישראל",
+        "ישראל"
+      ],
+      "termHits": 3,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק א דף רכג/א",
+      "section": "ויחי",
+      "length": 4,
+      "maxError": 0.09900990099009901,
+      "values": [
+        36,
+        65,
+        91,
+        159
+      ],
+      "words": [
+        "לאה",
+        "בגין",
+        "למהוי",
+        "חולקיה"
+      ],
+      "termHits": 3,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק ב דף קעה/ב",
+      "section": "בראשית",
+      "length": 4,
+      "maxError": 0.10273972602739725,
+      "values": [
+        73,
+        73,
+        161,
+        254
+      ],
+      "words": [
+        "חכמה",
+        "ובינה",
+        "עלאין",
+        "דסלקין"
+      ],
+      "termHits": 5,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ג דף קלג/א",
+      "section": "וארא",
+      "length": 4,
+      "maxError": 0.03409090909090909,
+      "values": [
+        50,
+        38,
+        85,
+        120
+      ],
+      "words": [
+        "לך",
+        "ויחדי",
+        "לאגנא",
+        "עלך"
+      ],
+      "termHits": 4,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ג דף עה/א",
+      "section": "אחרי מות",
+      "length": 4,
+      "maxError": 0.038461538461538464,
+      "values": [
+        36,
+        16,
+        50,
+        65
+      ],
+      "words": [
+        "לו",
+        "וי",
+        "לגביה",
+        "בגין"
+      ],
+      "termHits": 2,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק ג דף סב/א",
+      "section": "אחרי מות",
+      "length": 4,
+      "maxError": 0.0438871473354232,
+      "values": [
+        620,
+        18,
+        610,
+        601
+      ],
+      "words": [
+        "ירית",
+        "והוא",
+        "קשיר",
+        "קשרא"
+      ],
+      "termHits": 4,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק א דף קג/ב",
+      "section": "וירא",
+      "length": 6,
+      "maxError": 0.04838709677419355,
+      "values": [
+        50,
+        12,
+        65,
+        74,
+        138,
+        217
+      ],
+      "words": [
+        "כל",
+        "חד",
+        "כמה",
+        "דיכיל",
+        "לאדבקא",
+        "ברוחא"
+      ],
+      "termHits": 1,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ב דף קא/א",
+      "section": "משפטים",
+      "length": 4,
+      "maxError": 0.05054945054945055,
+      "values": [
+        410,
+        45,
+        432,
+        485
+      ],
+      "words": [
+        "שנין",
+        "מה",
+        "כתיב",
+        "תהלים"
+      ],
+      "termHits": 4,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ב דף קסב/א",
+      "section": "בראשית",
+      "length": 4,
+      "maxError": 0.06363636363636363,
+      "values": [
+        83,
+        13,
+        97,
+        117
+      ],
+      "words": [
+        "בכללא",
+        "חדא",
+        "ואלין",
+        "אינון"
+      ],
+      "termHits": 6,
+      "sacredVals": 1
+    },
+    {
+      "ref": "זוהר חלק ג דף קלו/א",
+      "section": "וארא",
+      "length": 4,
+      "maxError": 0.06511627906976744,
+      "values": [
+        12,
+        216,
+        214,
+        458
+      ],
+      "words": [
+        "חד",
+        "אורחא",
+        "דקיק",
+        "דמתאחדא"
+      ],
+      "termHits": 6,
+      "sacredVals": 1
+    },
+    {
+      "ref": "זוהר חלק ב דף קסב/א",
+      "section": "בראשית",
+      "length": 4,
+      "maxError": 0.08333333333333333,
+      "values": [
+        11,
+        13,
+        26,
+        41
+      ],
+      "words": [
+        "יא",
+        "יג",
+        "והיה",
+        "אם"
+      ],
+      "termHits": 4,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ב דף קסב/ב",
+      "section": "בראשית",
+      "length": 4,
+      "maxError": 0.08900523560209424,
+      "values": [
+        18,
+        91,
+        100,
+        208
+      ],
+      "words": [
+        "דדוד",
+        "מלכא",
+        "על",
+        "דרגא"
+      ],
+      "termHits": 2,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק ב דף פה/ב",
+      "section": "יתרו",
+      "length": 4,
+      "maxError": 0.09780439121756487,
+      "values": [
+        415,
+        65,
+        436,
+        452
+      ],
+      "words": [
+        "קדישא",
+        "כמה",
+        "דכתיב",
+        "מבית"
+      ],
+      "termHits": 6,
+      "sacredVals": 1
+    },
+    {
+      "ref": "זוהר חלק ב דף סח/א",
+      "section": "יתרו",
+      "length": 6,
+      "maxError": 0.09871244635193133,
+      "values": [
+        212,
+        13,
+        220,
+        210,
+        405,
+        660
+      ],
+      "words": [
+        "דרזא",
+        "חדא",
+        "קיימין",
+        "ברזא",
+        "דאת",
+        "תרין"
+      ],
+      "termHits": 1,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ב דף רכ/ב",
+      "section": "פקודי",
+      "length": 4,
+      "maxError": 0.11058823529411765,
+      "values": [
+        310,
+        115,
+        378,
+        541
+      ],
+      "words": [
+        "מסטרא",
+        "דימינא",
+        "ושמאלא",
+        "אתקם"
+      ],
+      "termHits": 6,
+      "sacredVals": 1
+    },
+    {
+      "ref": "זוהר חלק א דף קלג/א",
+      "section": "חיי שרה",
+      "length": 4,
+      "maxError": 0.1111111111111111,
+      "values": [
+        35,
+        10,
+        50,
+        62
+      ],
+      "words": [
+        "לה",
+        "דהא",
+        "כל",
+        "בני"
+      ],
+      "termHits": 2,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק ג דף טז/א",
+      "section": "ויקרא",
+      "length": 4,
+      "maxError": 0.11538461538461539,
+      "values": [
+        22,
+        26,
+        52,
+        87
+      ],
+      "words": [
+        "איהו",
+        "איהי",
+        "אימא",
+        "והיינו"
+      ],
+      "termHits": 2,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק ב דף קצו/ב",
+      "section": "ויקהל",
+      "length": 5,
+      "maxError": 0.050724637681159424,
+      "values": [
+        57,
+        10,
+        65,
+        73,
+        131
+      ],
+      "words": [
+        "און",
+        "דהא",
+        "דינא",
+        "בעא",
+        "עלייהו"
+      ],
+      "termHits": 0,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק ב דף כח/א",
+      "section": "וארא",
+      "length": 5,
+      "maxError": 0.10655737704918032,
+      "values": [
+        86,
+        58,
+        157,
+        209,
+        405
+      ],
+      "words": [
+        "כגוונא",
+        "דמטה",
+        "זמנין",
+        "דמהפכין",
+        "הנשים"
+      ],
+      "termHits": 2,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ב דף מב/א",
+      "section": "בא",
+      "length": 4,
+      "maxError": 0.02702702702702703,
+      "values": [
+        151,
+        71,
+        216,
+        281
+      ],
+      "words": [
+        "מימינא",
+        "מיכא",
+        "גבריא",
+        "רפא"
+      ],
+      "termHits": 5,
+      "sacredVals": 1
+    },
+    {
+      "ref": "זוהר חלק ב דף קכב/ב",
+      "section": "שופטים",
+      "length": 4,
+      "maxError": 0.032846715328467155,
+      "values": [
+        134,
+        67,
+        207,
+        265
+      ],
+      "words": [
+        "מלהטן",
+        "בגוון",
+        "סומקא",
+        "נהיר"
+      ],
+      "termHits": 3,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק א דף מא/א",
+      "section": "הקדמת הזהר",
+      "length": 4,
+      "maxError": 0.03592814371257485,
+      "values": [
+        100,
+        67,
+        161,
+        224
+      ],
+      "words": [
+        "על",
+        "כולהו",
+        "קיימא",
+        "דקיימין"
+      ],
+      "termHits": 3,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ב דף רא/א",
+      "section": "ויקהל",
+      "length": 4,
+      "maxError": 0.06060606060606061,
+      "values": [
+        22,
+        21,
+        45,
+        62
+      ],
+      "words": [
+        "איהו",
+        "ודאי",
+        "מה",
+        "בין"
+      ],
+      "termHits": 1,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק א דף קג/ב",
+      "section": "וירא",
+      "length": 4,
+      "maxError": 0.061855670103092786,
+      "values": [
+        35,
+        32,
+        65,
+        91
+      ],
+      "words": [
+        "לה",
+        "אלא",
+        "בגין",
+        "אלין"
+      ],
+      "termHits": 1,
+      "sacredVals": 3
+    },
+    {
+      "ref": "זוהר חלק ג דף רסד/ב",
+      "section": "עקב",
+      "length": 4,
+      "maxError": 0.06363636363636363,
+      "values": [
+        83,
+        13,
+        97,
+        117
+      ],
+      "words": [
+        "בכללא",
+        "חדא",
+        "ואלין",
+        "אינון"
+      ],
+      "termHits": 5,
+      "sacredVals": 1
+    },
+    {
+      "ref": "זוהר חלק ג דף קסד/א",
+      "section": "וארא",
+      "length": 4,
+      "maxError": 0.06802721088435375,
+      "values": [
+        97,
+        26,
+        121,
+        137
+      ],
+      "words": [
+        "ואלין",
+        "הכא",
+        "דאינון",
+        "מגדלין"
+      ],
+      "termHits": 3,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק ג דף קנד/א",
+      "section": "וארא",
+      "length": 4,
+      "maxError": 0.06896551724137931,
+      "values": [
+        16,
+        216,
+        248,
+        440
+      ],
+      "words": [
+        "האי",
+        "אריה",
+        "מזדעזען",
+        "רקיעין"
+      ],
+      "termHits": 3,
+      "sacredVals": 2
+    },
+    {
+      "ref": "זוהר חלק א דף נ/ב",
+      "section": "הקדמת הזהר",
+      "length": 4,
+      "maxError": 0.07276995305164319,
+      "values": [
+        401,
+        25,
+        401,
+        395
+      ],
+      "words": [
+        "תא",
+        "חזי",
+        "את",
+        "השמים"
+      ],
+      "termHits": 3,
+      "sacredVals": 2
+    }
+  ]
+}

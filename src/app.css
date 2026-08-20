@@ -1,0 +1,181 @@
+/* ── Zohar Explorer — Global Styles ─────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+Hebrew:wght@300;400;600&display=swap');
+
+:root {
+  /* Core palette — light mode */
+  --bg:          #f8f7f2;
+  --bg2:         #f0ede4;
+  --bg3:         #e8e4d8;
+  --surface:     #ffffff;
+  --surface2:    #f0ede4;
+  --border:      rgba(180,140,60,0.25);
+  --border-h:    rgba(180,140,60,0.55);
+
+  /* Gold accent — RuVector brand */
+  --gold:        #b8861a;
+  --gold-dim:    rgba(184,134,26,0.55);
+  --gold-glow:   0 0 18px rgba(184,134,26,0.2);
+
+  /* Semantic colours */
+  --cyan:        #0891b2;
+  --purple:      #7c3aed;
+  --green:       #16a34a;
+  --red:         #dc2626;
+  --blue:        #2563eb;
+  --pink:        #db2777;
+
+  /* Text */
+  --text:        #1a1a2e;
+  --text2:       #4a4a6a;
+  --text3:       #8a8aaa;
+
+  /* Sefirot group colours */
+  --chesed:      #2563eb;
+  --din:         #dc2626;
+  --tiferet:     #b8861a;
+  --netzach:     #16a34a;
+  --hod:         #7c3aed;
+  --yesod:       #0891b2;
+  --malkhut:     #db2777;
+  --einsof:      #1a1a2e;
+
+  /* Typography */
+  --font-sans:   'Inter', system-ui, sans-serif;
+  --font-heb:    'Noto Serif Hebrew', serif;
+  --font-mono:   'SF Mono', 'Fira Code', monospace;
+
+  /* Layout */
+  --sidebar-w:   260px;
+  --header-h:    52px;
+  --radius:      10px;
+  --radius-sm:   6px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 14px; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  overflow: hidden;
+  height: 100dvh;
+}
+
+#svelte { height: 100dvh; display: flex; flex-direction: column; }
+
+/* ── Scrollbars ───────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--surface2); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold-dim); }
+
+/* ── Hebrew text util ─────────────────────────────────────────── */
+.heb {
+  font-family: var(--font-heb);
+  direction: rtl;
+  unicode-bidi: embed;
+  letter-spacing: 0.04em;
+}
+
+/* ── Tag chip ─────────────────────────────────────────────────── */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 500;
+  border: 1px solid currentColor;
+  opacity: 0.85;
+}
+
+/* ── Glassmorphism card ───────────────────────────────────────── */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.18s;
+}
+.card:hover { border-color: var(--border-h); }
+
+/* ── Gold glow button ─────────────────────────────────────────── */
+.btn-gold {
+  background: linear-gradient(135deg, #b8861a, #d4a030);
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 7px 16px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: opacity 0.15s, box-shadow 0.15s;
+}
+.btn-gold:hover { opacity: 0.88; box-shadow: var(--gold-glow); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: color 0.15s, border-color 0.15s;
+}
+.btn-ghost:hover { color: var(--gold); border-color: var(--gold-dim); }
+.btn-ghost.active { color: var(--gold); border-color: var(--gold); background: rgba(232,166,52,0.08); }
+
+/* ── Input ────────────────────────────────────────────────────── */
+input[type="text"], input[type="number"], select {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  padding: 7px 12px;
+  outline: none;
+  transition: border-color 0.15s;
+  width: 100%;
+}
+input[type="text"]:focus,
+input[type="number"]:focus,
+select:focus { border-color: var(--gold-dim); }
+
+/* ── Divider ──────────────────────────────────────────────────── */
+.sep { border: none; border-top: 1px solid var(--border); margin: 12px 0; }
+
+/* ── Tooltip ──────────────────────────────────────────────────── */
+[data-tip] { position: relative; cursor: default; }
+[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%; transform: translateX(-50%);
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.12s;
+  z-index: 100;
+}
+[data-tip]:hover::after { opacity: 1; }
+
+/* ── Sefirot colour helpers ───────────────────────────────────── */
+.grp-0 { color: var(--chesed);  } .bg-grp-0 { background: rgba(96,165,250,0.12); border-color: rgba(96,165,250,0.3); }
+.grp-1 { color: var(--din);    } .bg-grp-1 { background: rgba(248,113,113,0.12); border-color: rgba(248,113,113,0.3); }
+.grp-2 { color: var(--tiferet);} .bg-grp-2 { background: rgba(232,166,52,0.12); border-color: rgba(232,166,52,0.3); }
+.grp-3 { color: var(--netzach);} .bg-grp-3 { background: rgba(74,222,128,0.12); border-color: rgba(74,222,128,0.3); }
+.grp-4 { color: var(--hod);    } .bg-grp-4 { background: rgba(167,139,250,0.12); border-color: rgba(167,139,250,0.3); }
+.grp-5 { color: var(--yesod);  } .bg-grp-5 { background: rgba(61,214,245,0.12); border-color: rgba(61,214,245,0.3); }
+.grp-6 { color: var(--malkhut);} .bg-grp-6 { background: rgba(244,114,182,0.12); border-color: rgba(244,114,182,0.3); }
+.grp-7 { color: var(--einsof); } .bg-grp-7 { background: rgba(26,26,46,0.06); border-color: rgba(26,26,46,0.2); }
