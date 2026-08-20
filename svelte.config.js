@@ -6,7 +6,7 @@ const config = {
   preprocess: vitePreprocess(),
   kit: {
     adapter: adapter({ fallback: 'index.html' }),
-    paths: { base: '' },
+    paths: { base: process.env.BASE_PATH || '' },
   },
 };
 
