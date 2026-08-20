@@ -1,6 +1,7 @@
 <script lang="ts">
   import '../app.css';
   import { onMount } from 'svelte';
+  import { base } from '$app/paths';
   import {
     namesData, fibData, seqData, letterFreq, dataReady,
     activeTab, activeView,
@@ -33,10 +34,10 @@
   onMount(async () => {
     try {
       const [nd, fd, sd, lf] = await Promise.all([
-        loadJson('/data/zohar-names-72.json'),
-        loadJson('/data/zohar-fibonacci-context.json'),
-        loadJson('/data/zohar-sequences.json'),
-        loadJson('/data/zohar-letter-freq.json'),
+        loadJson(`${base}/data/zohar-names-72.json`),
+        loadJson(`${base}/data/zohar-fibonacci-context.json`),
+        loadJson(`${base}/data/zohar-sequences.json`),
+        loadJson(`${base}/data/zohar-letter-freq.json`),
       ]);
       namesData.set(nd);
       fibData.set(fd);
